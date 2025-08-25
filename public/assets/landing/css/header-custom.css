@@ -1,0 +1,309 @@
+/* Custom Header Styles for Authentication Modal Only */
+
+/* Authentication Modal Styling - Simple & Elegant */
+#authModal .modal-content {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    background: #ffffff;
+}
+
+#authModal .modal-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    border-radius: 12px 12px 0 0;
+    padding: 20px 24px 16px 24px;
+}
+
+#authModal .modal-title {
+    font-weight: 600;
+    font-size: 1.125rem;
+    color: #1f2937;
+    margin: 0;
+}
+
+#authModal .close {
+    color: #6b7280;
+    opacity: 1;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#authModal .close:hover {
+    color: #374151;
+    opacity: 1;
+}
+
+#authModal .modal-body {
+    padding: 24px;
+}
+
+/* Authentication Button Styles - Simple & Clean */
+.btn-auth-login,
+.btn-auth-register,
+.btn-auth-admin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+    border: 1px solid transparent;
+}
+
+.btn-auth-login i,
+.btn-auth-register i,
+.btn-auth-admin i {
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+.btn-auth-login span,
+.btn-auth-register span,
+.btn-auth-admin span {
+    flex: 1;
+    text-align: center;
+}
+
+.btn-auth-login {
+    background: #6366f1;
+    color: white;
+    border-color: #6366f1;
+}
+
+.btn-auth-login:hover {
+    background: #5b5dd1;
+    border-color: #5b5dd1;
+    color: white;
+    text-decoration: none;
+}
+
+.btn-auth-register {
+    background: #f9fafb;
+    color: #374151;
+    border-color: #d1d5db;
+}
+
+.btn-auth-register:hover {
+    background: #f3f4f6;
+    border-color: #9ca3af;
+    color: #374151;
+    text-decoration: none;
+}
+
+.btn-auth-admin {
+    background: #f9fafb;
+    color: #dc2626;
+    border-color: #fecaca;
+}
+
+.btn-auth-admin:hover {
+    background: #fef2f2;
+    border-color: #fca5a5;
+    color: #dc2626;
+    text-decoration: none;
+}
+
+/* User Login Modal Styling */
+#loginUserModal .modal-content,
+#registerUserModal .modal-content {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    background: #ffffff;
+}
+
+#loginUserModal .modal-header,
+#registerUserModal .modal-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    border-radius: 12px 12px 0 0;
+    padding: 20px 24px 16px 24px;
+}
+
+#loginUserModal .modal-title,
+#registerUserModal .modal-title {
+    font-weight: 600;
+    font-size: 1.125rem;
+    color: #1f2937;
+    margin: 0;
+}
+
+#loginUserModal .close,
+#registerUserModal .close {
+    color: #6b7280;
+    opacity: 1;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    padding: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#loginUserModal .close:hover,
+#registerUserModal .close:hover {
+    color: #374151;
+    opacity: 1;
+}
+
+#loginUserModal .modal-body,
+#registerUserModal .modal-body {
+    padding: 24px;
+}
+
+/* Form Styling */
+.form-label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 6px;
+    font-size: 0.875rem;
+}
+
+.form-control {
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 12px 16px;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+}
+
+.form-control:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+    outline: none;
+}
+
+/* Button Styling */
+.btn-login,
+.btn-register {
+    background: #2563eb;
+    color: white;
+    border: 1px solid #2563eb;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-login:hover,
+.btn-register:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    color: white;
+    text-decoration: none;
+}
+
+.btn-admin-login {
+    background: #dc2626;
+    color: white;
+    border: 1px solid #dc2626;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.875rem;
+    transition: all 0.2s ease;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-admin-login:hover {
+    background: #b91c1c;
+    border-color: #b91c1c;
+    color: white;
+    text-decoration: none;
+}
+
+.btn-outline-danger {
+    color: #dc2626;
+    border: 1px solid #dc2626;
+    background: transparent;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    text-decoration: none;
+}
+
+.btn-outline-danger:hover {
+    background: #dc2626;
+    color: white;
+    text-decoration: none;
+}
+
+/* Text Links */
+.text-primary {
+    color: #2563eb !important;
+    text-decoration: none;
+}
+
+.text-primary:hover {
+    color: #1d4ed8 !important;
+    text-decoration: underline;
+}
+
+.text-muted {
+    color: #6b7280 !important;
+}
+
+/* Divider Styling */
+.divider {
+    position: relative;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.divider::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: #e5e7eb;
+}
+
+.divider span {
+    background: white;
+    padding: 0 16px;
+    color: #6b7280;
+    font-size: 0.75rem;
+    position: relative;
+    z-index: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    #loginUserModal .modal-dialog,
+    #registerUserModal .modal-dialog {
+        margin: 1rem;
+    }
+}
+
